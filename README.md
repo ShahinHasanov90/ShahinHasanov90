@@ -26,7 +26,7 @@ Specialized in **GovTech / FinTech / BorderTech** — building systems where fal
 
 | System | Role |
 |--------|------|
-| [sovereign-risk-platform](https://github.com/ShahinHasanov90/sovereign-risk-platform) | Production customs intelligence platform. 12 risk types, 100K+ daily records, sub-100ms scoring. |
+| [sovereign-risk-platform](https://github.com/ShahinHasanov90/sovereign-risk-platform) | Streamlit app for customs risk-pattern analysis on declaration exports. 12 risk types, pattern matching, visual reports. |
 
 ### Intelligence Engines
 
@@ -45,7 +45,7 @@ Specialized in **GovTech / FinTech / BorderTech** — building systems where fal
 
 | System | Language | Role |
 |--------|----------|------|
-| [trade-data-pipeline](https://github.com/ShahinHasanov90/trade-data-pipeline) | Python | High-throughput ETL. Parallel extraction, validation, enrichment. 86K rec/sec. |
+| [trade-data-pipeline](https://github.com/ShahinHasanov90/trade-data-pipeline) | Python | ETL pipeline. Parallel extraction, validation, enrichment, PostgreSQL upsert. Reproducible benchmark script. |
 | [customs-data-warehouse](https://github.com/ShahinHasanov90/customs-data-warehouse) | SQL/dbt | Star schema data warehouse with dbt transformations and analytical views. |
 | [trade-flow-monitor](https://github.com/ShahinHasanov90/trade-flow-monitor) | Go | Data flow monitoring agent. Ingestion rate, freshness, schema drift, Prometheus. |
 | [trade-protocol-buffer](https://github.com/ShahinHasanov90/trade-protocol-buffer) | Go/gRPC | Protocol Buffer schemas for standardized trade data exchange. |
@@ -63,9 +63,9 @@ Specialized in **GovTech / FinTech / BorderTech** — building systems where fal
 
 | System | Language | Role |
 |--------|----------|------|
-| [high-perf-risk-scorer](https://github.com/ShahinHasanov90/high-perf-risk-scorer) | C | 1M+ declarations/sec risk scoring. SIMD-optimized, Welford online statistics. |
-| [trade-data-parser](https://github.com/ShahinHasanov90/trade-data-parser) | C | CSV/fixed-width/EDIFACT parser. Memory-mapped I/O, 2GB/sec throughput. |
-| [customs-declaration-codec](https://github.com/ShahinHasanov90/customs-declaration-codec) | C | WCO Data Model XML/JSON/binary encoder-decoder with CRC32 integrity. |
+| [high-perf-risk-scorer](https://github.com/ShahinHasanov90/high-perf-risk-scorer) | C | Single-threaded C risk scoring, ~640K declarations/sec end-to-end (measured, `make bench`). Welford online statistics. |
+| [trade-data-parser](https://github.com/ShahinHasanov90/trade-data-parser) | C | CSV/fixed-width/EDIFACT parser. Memory-mapped I/O, ~500 MB/s single-threaded CSV parsing (measured, `make bench`). |
+| [customs-declaration-codec](https://github.com/ShahinHasanov90/customs-declaration-codec) | C | Early-stage codec for WCO Data Model declarations: API, validation and integrity scaffolding; XML/JSON/binary formats planned. |
 | [border-queue-optimizer](https://github.com/ShahinHasanov90/border-queue-optimizer) | C | Border crossing queue optimization. DES simulation, M/M/c models, Erlang-C. |
 | [risk-scoring-benchmark](https://github.com/ShahinHasanov90/risk-scoring-benchmark) | Rust | Performance benchmarking framework for risk scoring engines. Throughput, latency percentiles, synthetic workloads. |
 | [logistics-pathfinder](https://github.com/ShahinHasanov90/logistics-pathfinder) | F#/.NET | Multi-modal trade routing. Dijkstra, A*, and Yen's k-shortest-paths over port/border/hub networks. |
