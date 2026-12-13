@@ -1,6 +1,6 @@
 <h1 align="center">Shahin Hasanov</h1>
 <h3 align="center">AI Risk Systems Architect</h3>
-<p align="center">Customs Intelligence Platforms &middot; Trade Fraud Detection &middot; BorderTech Systems</p>
+<p align="center">Risk Scoring &middot; Fraud Detection &middot; Data Engineering &middot; Multilingual NLP</p>
 
 <p align="center">
   <a href="mailto:apucalip@gmail.com"><img src="https://img.shields.io/badge/Email-apucalip%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white" /></a>
@@ -9,16 +9,16 @@
 
 ---
 
-I architect production intelligence systems for customs and trade operations — risk scoring platforms, fraud detection engines, and multilingual NLP pipelines processing **100K+ declarations daily** with sub-100ms decisioning.
+I build risk scoring platforms, fraud detection engines and multilingual NLP pipelines (Azerbaijani, Russian, English) for trade and financial data.
 
 ```
-Trade Declarations ──► Ingestion Pipeline ──► Risk Scoring Engine ──► Fraud Intelligence
-     100K+/day              ETL + Validation       12 threat vectors       ML + Rules + SHAP
+Trade Records ───────► Ingestion Pipeline ──► Risk Scoring Engine ──► Fraud Intelligence
+                            ETL + Validation       12 threat vectors       ML + Rules + SHAP
                             HS code enrichment      real-time + batch      explainable decisions
                             entity resolution       composite scoring      alerting + audit trail
 ```
 
-Specialized in **GovTech / FinTech / BorderTech** — building systems where false negatives cost governments billions and false positives waste inspection resources.
+Focused on systems where a missed case is expensive and a false alarm wastes review time.
 
 ---
 
@@ -65,7 +65,7 @@ Specialized in **GovTech / FinTech / BorderTech** — building systems where fal
 |--------|----------|------|
 | [high-perf-risk-scorer](https://github.com/ShahinHasanov90/high-perf-risk-scorer) | C | Single-threaded C risk scoring, ~640K declarations/sec end-to-end (measured, `make bench`). Welford online statistics. |
 | [trade-data-parser](https://github.com/ShahinHasanov90/trade-data-parser) | C | CSV/fixed-width/EDIFACT parser. Memory-mapped I/O, ~500 MB/s single-threaded CSV parsing (measured, `make bench`). |
-| [customs-declaration-codec](https://github.com/ShahinHasanov90/customs-declaration-codec) | C | Early-stage codec for WCO Data Model declarations: API, validation and integrity scaffolding; XML/JSON/binary formats planned. |
+| [customs-declaration-codec](https://github.com/ShahinHasanov90/customs-declaration-codec) | C | Early-stage codec for structured documents: API, validation and integrity scaffolding; XML/JSON/binary formats planned. |
 | [border-queue-optimizer](https://github.com/ShahinHasanov90/border-queue-optimizer) | C | Border crossing queue optimization. DES simulation, M/M/c models, Erlang-C. |
 | [risk-scoring-benchmark](https://github.com/ShahinHasanov90/risk-scoring-benchmark) | Rust | Performance benchmarking framework for risk scoring engines. Throughput, latency percentiles, synthetic workloads. |
 | [logistics-pathfinder](https://github.com/ShahinHasanov90/logistics-pathfinder) | F#/.NET | Multi-modal trade routing. Dijkstra, A*, and Yen's k-shortest-paths over port/border/hub networks. |
